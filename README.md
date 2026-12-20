@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Daffa Pradana Tsaqif — Game Developer, Web Developer, UI/UX Designer, Video Editor" width="100%">
+<img src="./banner.svg" alt="Daffa Pradana Tsaqif — Game Developer, Web Developer, UI/UX Designer, Video Editor" width="100%">
 
 <a href="https://github.com/Daffapradanat">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=A4E619&center=true&vCenter=true&width=640&height=48&lines=Game+Developer;Web+Developer;UI%2FUX+Designer;Video+Editor;Exploring+AI+%26+Deep+Learning" alt="Typing SVG" />
@@ -42,13 +42,13 @@ Let's brainstorm your "impossible" concepts!
 <h2 align="center">✦ What I Do</h2>
 
 <p align="center">
-  <img src="./assets/what-i-do.svg" alt="Game development, web development, UI/UX design and video editing" width="100%">
+  <img src="./what-i-do.svg" alt="Game development, web development, UI/UX design and video editing" width="100%">
 </p>
 
 <h2 align="center">✦ Currently</h2>
 
 <p align="center">
-  <img src="./assets/focus.svg" alt="Currently exploring AI and fullstack development" width="100%">
+  <img src="./focus.svg" alt="Currently exploring AI and fullstack development" width="100%">
 </p>
 
 <h2 align="center">✦ Tech Stack</h2>
@@ -102,7 +102,7 @@ Let's brainstorm your "impossible" concepts!
 <br>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Let's build something wild together" width="100%">
+  <img src="./footer.svg" alt="Let's build something wild together" width="100%">
 </p>
 
 <p align="center">
