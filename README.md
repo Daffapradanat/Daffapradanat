@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Daffa Pradana Tsaqif, Game Developer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="hero-light.svg">
+    <img src="hero-dark.svg" alt="Daffa Pradana Tsaqif, Game Developer" width="100%">
   </picture>
 </p>
 
@@ -12,32 +12,37 @@
   <a href="https://discord.gg/neoleo_"><img src="https://img.shields.io/badge/Discord-121213?style=for-the-badge&logo=discord&logoColor=D5D577" alt="Discord"></a>
 </p>
 
+<p align="center">
+  <a href="#about">About</a> &nbsp;/&nbsp;
+  <a href="#projects">Projects</a> &nbsp;/&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;/&nbsp;
+  <a href="#github-analytics">Analytics</a>
+</p>
+
 ## About
 
-Mahasiswa Teknologi Game di PENS yang suka mengubah ide yang terlihat mustahil menjadi produk yang jalan. Saat ini fokus ke pengembangan game dengan Unity 3D dan integrasi AI, serta berkolaborasi dengan Light House Studio.
+Mahasiswa Teknologi Game di PENS yang suka mengubah ide yang terlihat mustahil menjadi produk yang jalan. Saat ini fokus ke **pengembangan game dengan Unity 3D** dan **integrasi AI**, serta berkolaborasi dengan Light House Studio.
 
-<details>
-<summary>Fun fact</summary>
-<br>
-Ide paling gila sering jadi awal inovasi. Bawa konsep "mustahil" kamu, kita bahas bareng.
-</details>
+> [!TIP]
+> Punya ide yang terdengar mustahil? Ide paling gila sering jadi awal inovasi. Hubungi lewat Discord atau LinkedIn di atas, kita bahas bareng.
 
-## What I Build
+## Projects
 
-| Area | Fokus |
-| --- | --- |
-| **Games** | Proyek berbasis Unity dengan mekanik menarik dan performa yang dioptimasi |
-| **AI** | Integrasi deep learning dan machine learning ke aplikasi web |
-| **Web** | Aplikasi fullstack dengan UI/UX modern, dari konsep sampai deployment |
+| Proyek | Deskripsi | Teknologi |
+| :--- | :--- | :--- |
+| **Warmindo** | Game simulasi masak dan restoran 2D | Unity 6, C# |
+| **Flood Warning!** | Game survival isometrik berbasis grid | Game dev |
+| **The Sealed Volcano Island** | Game 3D dengan quest NPC, toko, dan boss | Three.js |
+| **Car Crash Arcade** | Game arcade tugas akhir Grafika Komputer | C++, OpenGL |
 
 ## Tech Stack
 
 | | |
-| --- | --- |
-| **Game** | <img src="https://img.shields.io/badge/Unity-121213?style=flat-square&logo=unity&logoColor=D5D577" alt="Unity"> <img src="https://img.shields.io/badge/C%23-121213?style=flat-square&logo=csharp&logoColor=D5D577" alt="C%23"> |
-| **Backend** | <img src="https://img.shields.io/badge/PHP-121213?style=flat-square&logo=php&logoColor=D5D577" alt="PHP"> <img src="https://img.shields.io/badge/Laravel-121213?style=flat-square&logo=laravel&logoColor=D5D577" alt="Laravel"> <img src="https://img.shields.io/badge/Node.js-121213?style=flat-square&logo=nodedotjs&logoColor=D5D577" alt="Node.js"> <img src="https://img.shields.io/badge/MySQL-121213?style=flat-square&logo=mysql&logoColor=D5D577" alt="MySQL"> |
-| **Frontend** | <img src="https://img.shields.io/badge/HTML5-121213?style=flat-square&logo=html5&logoColor=D5D577" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-121213?style=flat-square&logo=css3&logoColor=D5D577" alt="CSS3"> <img src="https://img.shields.io/badge/SCSS-121213?style=flat-square&logo=sass&logoColor=D5D577" alt="SCSS"> <img src="https://img.shields.io/badge/JavaScript-121213?style=flat-square&logo=javascript&logoColor=D5D577" alt="JavaScript"> |
-| **Tools** | <img src="https://img.shields.io/badge/Git-121213?style=flat-square&logo=git&logoColor=D5D577" alt="Git"> <img src="https://img.shields.io/badge/Postman-121213?style=flat-square&logo=postman&logoColor=D5D577" alt="Postman"> <img src="https://img.shields.io/badge/Figma-121213?style=flat-square&logo=figma&logoColor=D5D577" alt="Figma"> |
+| :--- | :--- |
+| **Game** | <img src="https://img.shields.io/badge/Unity-121213?style=for-the-badge&logo=unity&logoColor=D5D577" alt="Unity">&nbsp;<img src="https://img.shields.io/badge/C%23-121213?style=for-the-badge&logo=csharp&logoColor=D5D577" alt="C%23"> |
+| **Backend** | <img src="https://img.shields.io/badge/PHP-121213?style=for-the-badge&logo=php&logoColor=D5D577" alt="PHP">&nbsp;<img src="https://img.shields.io/badge/Laravel-121213?style=for-the-badge&logo=laravel&logoColor=D5D577" alt="Laravel">&nbsp;<img src="https://img.shields.io/badge/Node.js-121213?style=for-the-badge&logo=nodedotjs&logoColor=D5D577" alt="Node.js">&nbsp;<img src="https://img.shields.io/badge/MySQL-121213?style=for-the-badge&logo=mysql&logoColor=D5D577" alt="MySQL"> |
+| **Frontend** | <img src="https://img.shields.io/badge/HTML5-121213?style=for-the-badge&logo=html5&logoColor=D5D577" alt="HTML5">&nbsp;<img src="https://img.shields.io/badge/CSS3-121213?style=for-the-badge&logo=css3&logoColor=D5D577" alt="CSS3">&nbsp;<img src="https://img.shields.io/badge/SCSS-121213?style=for-the-badge&logo=sass&logoColor=D5D577" alt="SCSS">&nbsp;<img src="https://img.shields.io/badge/JavaScript-121213?style=for-the-badge&logo=javascript&logoColor=D5D577" alt="JavaScript"> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-121213?style=for-the-badge&logo=git&logoColor=D5D577" alt="Git">&nbsp;<img src="https://img.shields.io/badge/Postman-121213?style=for-the-badge&logo=postman&logoColor=D5D577" alt="Postman">&nbsp;<img src="https://img.shields.io/badge/Figma-121213?style=for-the-badge&logo=figma&logoColor=D5D577" alt="Figma"> |
 
 ## GitHub Analytics
 
